@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Новый 2027 год — Обратный отсчёт</title>
+  <meta name="description" content="Праздничная страница с обратным отсчётом до Нового 2027 года: гирлянды, снег и таймер." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Снег (canvas) -->
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <!-- Гирлянда -->
+  <div class="garland" aria-hidden="true">
+    <div class="garland__wire"></div>
+    <div class="garland__lights" id="garland-lights"></div>
+  </div>
+
+  <main class="page">
+    <header class="hero">
+      <p class="hero__eyebrow">🎄 Скоро праздник!</p>
+      <h1 class="hero__title">
+        Новый <span class="hero__year" id="year-label">2027</span> год
+      </h1>
+      <p class="hero__subtitle">До боя курантов осталось совсем немного…</p>
+    </header>
+
+    <!-- Обратный отсчёт -->
+    <section class="countdown" aria-label="Обратный отсчёт до Нового года">
+      <div class="countdown__cell">
+        <span class="countdown__value" id="cd-days">--</span>
+        <span class="countdown__label">дней</span>
+      </div>
+      <div class="countdown__sep" aria-hidden="true">:</div>
+      <div class="countdown__cell">
+        <span class="countdown__value" id="cd-hours">--</span>
+        <span class="countdown__label">часов</span>
+      </div>
+      <div class="countdown__sep" aria-hidden="true">:</div>
+      <div class="countdown__cell">
+        <span class="countdown__value" id="cd-minutes">--</span>
+        <span class="countdown__label">минут</span>
+      </div>
+      <div class="countdown__sep" aria-hidden="true">:</div>
+      <div class="countdown__cell">
+        <span class="countdown__value" id="cd-seconds">--</span>
+        <span class="countdown__label">секунд</span>
+      </div>
+    </section>
+
+    <!-- Карточки пожеланий -->
+    <section class="cards" aria-label="Праздничные карточки">
+      <article class="card">
+        <div class="card__emoji">⭐</div>
+        <h2 class="card__title">Мечтай</h2>
+        <p class="card__text">Загадай самое смелое желание ровно в полночь — оно обязательно сбудется.</p>
+      </article>
+      <article class="card">
+        <div class="card__emoji">🎁</div>
+        <h2 class="card__title">Дари</h2>
+        <p class="card__text">Тёплые слова и подарки близким — лучший способ начать новый год.</p>
+      </article>
+      <article class="card">
+        <div class="card__emoji">🥂</div>
+        <h2 class="card__title">Празднуй</h2>
+        <p class="card__text">Собери друзей, включи любимую музыку и встречай 2027-й во всеоружии!</p>
+      </article>
+    </section>
+
+    <button class="btn" id="confetti-btn" type="button">🎉 Запустить конфетти!</button>
+  </main>
+
+  <footer class="footer">
+    <p>С наступающим Новым 2027 годом! ❄️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
